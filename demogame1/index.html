@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제비우스 - 세로 스크롤 슈팅 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div class="info-panel">
+            <div class="score">점수: <span id="score">0</span></div>
+            <div class="lives">생명: <span id="lives">3</span></div>
+            <div class="level">레벨: <span id="level">1</span></div>
+            <div class="bullet-level">총알: <span id="bulletLevel">1</span>발</div>
+        </div>
+        <div class="game-over" id="gameOver">
+            <h1>게임 오버</h1>
+            <p>최종 점수: <span id="finalScore">0</span></p>
+            <button onclick="location.reload()">게임 다시 시작</button>
+        </div>
+        <div class="game-start" id="gameStart">
+            <h1>제비우스</h1>
+            <p>화살표 키로 이동, 스페이스바로 발사</p>
+            <button onclick="startGame()">게임 시작</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

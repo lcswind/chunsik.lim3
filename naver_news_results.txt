@@ -1,0 +1,34 @@
+=== 네이버 뉴스 크롤링 결과 ===
+검색어: 주식
+기사 수: 10
+
+1. [이데일리] 상장주식소유자 1456만명…삼성전자 주주 461만명 ‘최다’
+   링크: http://www.edaily.co.kr/news/newspath.asp?newsid=03394806645384632
+
+2. [매일경제] [단독] ‘아침7시주식거래’ 9월로 연기…증권업계 요구 다 들어줬다
+   링크: https://www.mk.co.kr/article/11990125
+
+3. [뉴시스] 진양곤 의장, HLB파나진 등 계열사주식추가 장내매수
+   링크: https://www.newsis.com/view/NISX20260317_0003551514
+
+4. [동아일보] 李 “주식판 돈 왜 이틀뒤 주나”…거래소 “하루로 당기겠다”
+   링크: https://www.donga.com/news/Politics/article/all/20260318/133556068/2
+
+5. [지디넷코리아] 롯데이노베이트 경영진 20명, 자사주주식매입 나섰다…이유는?
+   링크: https://zdnet.co.kr/view/?no=20260318095350
+
+6. [헤럴드경제] 해외주식대신 ‘국내 ETF’로…순자산액 150조 돌파
+   링크: https://biz.heraldcorp.com/article/10697065?ref=naver
+
+7. [경향신문] [속보] 이 대통령 “주식오늘 팔았는데, 돈은 왜 이틀 뒤에 주나···조...
+   링크: https://www.khan.co.kr/article/202603181431001
+
+8. [파이낸셜뉴스] 지난해주식소유자 1456만명 사상 최대...삼전 461만명 '최다'
+   링크: http://www.fnnews.com/news/202603181343055308
+
+9. [조선일보] 美 SEC “코인은주식아닌 상품”... 10년 규제 족쇄 풀렸다
+   링크: https://www.chosun.com/economy/economy_general/2026/03/18/ARRMIIC4PNCNJJHE777YYSXTZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+
+10. [부산일보] [속보] 이 대통령 "오늘주식팔면 돈은 모레 지급? 필요하면 조정 검토...
+   링크: https://www.busan.com/view/busan/view.php?code=2026031815153960313
+

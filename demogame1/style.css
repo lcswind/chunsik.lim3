@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    position: relative;
+    width: 400px;
+    height: 600px;
+    background: #000;
+    border: 3px solid #00ff00;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+canvas {
+    display: block;
+    background: #000;
+}
+
+.info-panel {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #00ff00;
+    font-size: 14px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00ff00;
+    z-index: 10;
+}
+
+.info-panel div {
+    margin-bottom: 5px;
+}
+
+.score, .lives, .level {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 5px 10px;
+    border: 1px solid #00ff00;
+    border-radius: 3px;
+}
+
+#gameOver, #gameStart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.95);
+    padding: 40px;
+    text-align: center;
+    border: 2px solid #00ff00;
+    border-radius: 10px;
+    color: #00ff00;
+    font-weight: bold;
+    z-index: 20;
+    display: none;
+}
+
+#gameStart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#gameOver h1, #gameStart h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+#gameOver p, #gameStart p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+#gameOver button, #gameStart button {
+    background: #00ff00;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#gameOver button:hover, #gameStart button:hover {
+    background: #00cc00;
+    box-shadow: 0 0 15px #00ff00;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(0, 255, 0, 0.8);
+    }
+}
+
+.game-container {
+    animation: pulse 2s infinite;
+}
